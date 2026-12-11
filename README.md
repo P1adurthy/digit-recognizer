@@ -1,29 +1,14 @@
-# Handwritten Digit Recognizer ✍️
+# Digit Recognizer
 
-A small computer vision project: the model looks at tiny 8x8 pictures of
-handwritten numbers and guesses which digit (0–9) each one is.
+I wanted to see if a simple model could read handwritten numbers, so I tried it on the small digits dataset that comes with scikit learn. Every image is just 8x8 pixels, which turns into 64 numbers the model can learn from.
 
-## What it does
+I used logistic regression and it gets around 96% right, which honestly surprised me for something this simple.
 
-- Loads the digits dataset that comes with scikit-learn (no download needed)
-- Turns each image into 64 pixel values
-- Trains a Logistic Regression model
-- Prints the accuracy and compares real vs predicted digits
+To run it:
 
-## How to run it
-
-```bash
+```
 pip install -r requirements.txt
 python recognize_digits.py
 ```
 
-## What I learned
-
-- An image is really just a grid of numbers
-- Even a simple model can read handwriting pretty well
-- How to check results by comparing predictions with the real answers
-
-## Ideas for later
-
-- Show the images that the model got wrong with matplotlib
-- Try a small neural network (MLPClassifier) and compare
+Next I'd like to try a small neural network on it and see how much better it does.
